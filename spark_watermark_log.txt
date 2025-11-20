@@ -1,0 +1,1663 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/11/20 10:54:46 WARN Utils: Your hostname, Vishruths-MacBook-Pro.local, resolves to a loopback address: 127.0.0.1; using 172.16.137.155 instead (on interface en0)
+25/11/20 10:54:46 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/Users/vishruthvijay/envhome_py11/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/vishruthvijay/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/vishruthvijay/.ivy2.5.2/jars
+org.apache.spark#spark-sql-kafka-0-10_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-0597dcc1-7e70-4049-a161-81c0bda9265c;1.0
+	confs: [default]
+	found org.apache.spark#spark-sql-kafka-0-10_2.13;3.5.1 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.13;3.5.1 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in local-m2-cache
+	found org.xerial.snappy#snappy-java;1.1.10.3 in central
+	found org.slf4j#slf4j-api;2.0.7 in local-m2-cache
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.0.4 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+:: resolution report :: resolve 360ms :: artifacts dl 11ms
+	:: modules in use:
+	com.google.code.findbugs#jsr305;3.0.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.13;3.5.1 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.13;3.5.1 from central in [default]
+	org.lz4#lz4-java;1.8.0 from local-m2-cache in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.0.4 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from local-m2-cache in [default]
+	org.xerial.snappy#snappy-java;1.1.10.3 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   12  |   0   |   0   |   0   ||   12  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-0597dcc1-7e70-4049-a161-81c0bda9265c
+	confs: [default]
+	0 artifacts copied, 12 already retrieved (0kB/6ms)
+25/11/20 10:54:47 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+25/11/20 10:54:49 INFO SparkContext: Running Spark version 4.0.1
+25/11/20 10:54:49 INFO SparkContext: OS info Mac OS X, 26.1, x86_64
+25/11/20 10:54:49 INFO SparkContext: Java version 19.0.1
+25/11/20 10:54:49 INFO ResourceUtils: ==============================================================
+25/11/20 10:54:49 INFO ResourceUtils: No custom resources configured for spark.driver.
+25/11/20 10:54:49 INFO ResourceUtils: ==============================================================
+25/11/20 10:54:49 INFO SparkContext: Submitted application: CTR
+25/11/20 10:54:49 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+25/11/20 10:54:49 INFO ResourceProfile: Limiting resource is cpu
+25/11/20 10:54:49 INFO ResourceProfileManager: Added ResourceProfile id: 0
+25/11/20 10:54:49 INFO SecurityManager: Changing view acls to: vishruthvijay
+25/11/20 10:54:49 INFO SecurityManager: Changing modify acls to: vishruthvijay
+25/11/20 10:54:49 INFO SecurityManager: Changing view acls groups to: vishruthvijay
+25/11/20 10:54:49 INFO SecurityManager: Changing modify acls groups to: vishruthvijay
+25/11/20 10:54:49 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: vishruthvijay groups with view permissions: EMPTY; users with modify permissions: vishruthvijay; groups with modify permissions: EMPTY; RPC SSL disabled
+25/11/20 10:54:49 INFO Utils: Successfully started service 'sparkDriver' on port 50554.
+25/11/20 10:54:49 INFO SparkEnv: Registering MapOutputTracker
+25/11/20 10:54:49 INFO SparkEnv: Registering BlockManagerMaster
+25/11/20 10:54:50 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+25/11/20 10:54:50 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+25/11/20 10:54:50 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+25/11/20 10:54:50 INFO DiskBlockManager: Created local directory at /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/blockmgr-5f1d675e-52c3-4f47-9c1f-1b47770cf13c
+25/11/20 10:54:50 INFO SparkEnv: Registering OutputCommitCoordinator
+25/11/20 10:54:50 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+25/11/20 10:54:50 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar at spark://172.16.137.155:50554/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar at spark://172.16.137.155:50554/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar at spark://172.16.137.155:50554/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.4.1.jar at spark://172.16.137.155:50554/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at spark://172.16.137.155:50554/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.11.1.jar at spark://172.16.137.155:50554/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at spark://172.16.137.155:50554/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar at spark://172.16.137.155:50554/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar at spark://172.16.137.155:50554/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.7.jar at spark://172.16.137.155:50554/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at spark://172.16.137.155:50554/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added JAR file:///Users/vishruthvijay/.ivy2.5.2/jars/commons-logging_commons-logging-1.1.3.jar at spark://172.16.137.155:50554/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.4.1.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.4.1.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.kafka_kafka-clients-3.4.1.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/com.google.code.findbugs_jsr305-3.0.0.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.11.1.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.11.1.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.commons_commons-pool2-2.11.1.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.lz4_lz4-java-1.8.0.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.xerial.snappy_snappy-java-1.1.10.3.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.7.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.7.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.slf4j_slf4j-api-2.0.7.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+25/11/20 10:54:50 INFO SparkContext: Added file file:///Users/vishruthvijay/.ivy2.5.2/jars/commons-logging_commons-logging-1.1.3.jar at file:///Users/vishruthvijay/.ivy2.5.2/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Copying /Users/vishruthvijay/.ivy2.5.2/jars/commons-logging_commons-logging-1.1.3.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/commons-logging_commons-logging-1.1.3.jar
+25/11/20 10:54:50 INFO SecurityManager: Changing view acls to: vishruthvijay
+25/11/20 10:54:50 INFO SecurityManager: Changing modify acls to: vishruthvijay
+25/11/20 10:54:50 INFO SecurityManager: Changing view acls groups to: vishruthvijay
+25/11/20 10:54:50 INFO SecurityManager: Changing modify acls groups to: vishruthvijay
+25/11/20 10:54:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: vishruthvijay groups with view permissions: EMPTY; users with modify permissions: vishruthvijay; groups with modify permissions: EMPTY; RPC SSL disabled
+25/11/20 10:54:50 INFO Executor: Starting executor ID driver on host 172.16.137.155
+25/11/20 10:54:50 INFO Executor: OS info Mac OS X, 26.1, x86_64
+25/11/20 10:54:50 INFO Executor: Java version 19.0.1
+25/11/20 10:54:50 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+25/11/20 10:54:50 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@2481a1c9 for default.
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.slf4j_slf4j-api-2.0.7.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.slf4j_slf4j-api-2.0.7.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.xerial.snappy_snappy-java-1.1.10.3.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.kafka_kafka-clients-3.4.1.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.kafka_kafka-clients-3.4.1.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/commons-logging_commons-logging-1.1.3.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/commons-logging_commons-logging-1.1.3.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/com.google.code.findbugs_jsr305-3.0.0.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/com.google.code.findbugs_jsr305-3.0.0.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.commons_commons-pool2-2.11.1.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.commons_commons-pool2-2.11.1.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.lz4_lz4-java-1.8.0.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.lz4_lz4-java-1.8.0.jar
+25/11/20 10:54:50 INFO Executor: Fetching file:///Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: /Users/vishruthvijay/.ivy2.5.2/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+25/11/20 10:54:50 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO TransportClientFactory: Successfully created connection to /172.16.137.155:50554 after 22 ms (0 ms spent in bootstraps)
+25/11/20 10:54:50 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.xerial.snappy_snappy-java-1.1.10.3.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp8438583121953988871.tmp
+25/11/20 10:54:50 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp8438583121953988871.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.xerial.snappy_snappy-java-1.1.10.3.jar
+25/11/20 10:54:50 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.xerial.snappy_snappy-java-1.1.10.3.jar to class loader default
+25/11/20 10:54:50 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp17135312675636830213.tmp
+25/11/20 10:54:50 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp17135312675636830213.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar
+25/11/20 10:54:50 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.spark_spark-token-provider-kafka-0-10_2.13-3.5.1.jar to class loader default
+25/11/20 10:54:50 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.lz4_lz4-java-1.8.0.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.lz4_lz4-java-1.8.0.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp2371169877702445916.tmp
+25/11/20 10:54:50 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp2371169877702445916.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.lz4_lz4-java-1.8.0.jar
+25/11/20 10:54:50 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.lz4_lz4-java-1.8.0.jar to class loader default
+25/11/20 10:54:50 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp13807936453362861950.tmp
+25/11/20 10:54:50 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp13807936453362861950.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar
+25/11/20 10:54:50 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.spark_spark-sql-kafka-0-10_2.13-3.5.1.jar to class loader default
+25/11/20 10:54:50 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.apache.hadoop_hadoop-client-api-3.3.4.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp14404273283234483100.tmp
+25/11/20 10:54:50 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp14404273283234483100.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.hadoop_hadoop-client-api-3.3.4.jar
+25/11/20 10:54:50 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.hadoop_hadoop-client-api-3.3.4.jar to class loader default
+25/11/20 10:54:50 INFO Executor: Fetching spark://172.16.137.155:50554/jars/com.google.code.findbugs_jsr305-3.0.0.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Fetching spark://172.16.137.155:50554/jars/com.google.code.findbugs_jsr305-3.0.0.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp9729870075244882936.tmp
+25/11/20 10:54:50 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp9729870075244882936.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/com.google.code.findbugs_jsr305-3.0.0.jar
+25/11/20 10:54:50 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/com.google.code.findbugs_jsr305-3.0.0.jar to class loader default
+25/11/20 10:54:50 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp9624653998436623554.tmp
+25/11/20 10:54:50 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp9624653998436623554.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar
+25/11/20 10:54:50 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.hadoop_hadoop-client-runtime-3.3.4.jar to class loader default
+25/11/20 10:54:50 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.slf4j_slf4j-api-2.0.7.jar with timestamp 1763616289675
+25/11/20 10:54:50 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.slf4j_slf4j-api-2.0.7.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp11430448612804208392.tmp
+25/11/20 10:54:50 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp11430448612804208392.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.slf4j_slf4j-api-2.0.7.jar
+25/11/20 10:54:51 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.slf4j_slf4j-api-2.0.7.jar to class loader default
+25/11/20 10:54:51 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar with timestamp 1763616289675
+25/11/20 10:54:51 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp14758733062386912672.tmp
+25/11/20 10:54:51 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp14758733062386912672.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar
+25/11/20 10:54:51 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.scala-lang.modules_scala-parallel-collections_2.13-1.0.4.jar to class loader default
+25/11/20 10:54:51 INFO Executor: Fetching spark://172.16.137.155:50554/jars/commons-logging_commons-logging-1.1.3.jar with timestamp 1763616289675
+25/11/20 10:54:51 INFO Utils: Fetching spark://172.16.137.155:50554/jars/commons-logging_commons-logging-1.1.3.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp5683460160606798387.tmp
+25/11/20 10:54:51 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp5683460160606798387.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/commons-logging_commons-logging-1.1.3.jar
+25/11/20 10:54:51 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/commons-logging_commons-logging-1.1.3.jar to class loader default
+25/11/20 10:54:51 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.apache.commons_commons-pool2-2.11.1.jar with timestamp 1763616289675
+25/11/20 10:54:51 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.apache.commons_commons-pool2-2.11.1.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp5919093723075094053.tmp
+25/11/20 10:54:51 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp5919093723075094053.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.commons_commons-pool2-2.11.1.jar
+25/11/20 10:54:51 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.commons_commons-pool2-2.11.1.jar to class loader default
+25/11/20 10:54:51 INFO Executor: Fetching spark://172.16.137.155:50554/jars/org.apache.kafka_kafka-clients-3.4.1.jar with timestamp 1763616289675
+25/11/20 10:54:51 INFO Utils: Fetching spark://172.16.137.155:50554/jars/org.apache.kafka_kafka-clients-3.4.1.jar to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp14458943611160765054.tmp
+25/11/20 10:54:51 INFO Utils: /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/fetchFileTemp14458943611160765054.tmp has been previously copied to /private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.kafka_kafka-clients-3.4.1.jar
+25/11/20 10:54:51 INFO Executor: Adding file:/private/var/folders/32/_crg6wsd72gg8rr72wvnrbr00000gn/T/spark-24492f52-2df8-4212-a1eb-406402faf506/userFiles-1f67fde3-c290-4a90-8be7-a5c6a7b0352a/org.apache.kafka_kafka-clients-3.4.1.jar to class loader default
+25/11/20 10:54:51 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 50556.
+25/11/20 10:54:51 INFO NettyBlockTransferService: Server created on 172.16.137.155:50556
+25/11/20 10:54:51 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+25/11/20 10:54:51 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 172.16.137.155, 50556, None)
+25/11/20 10:54:51 INFO BlockManagerMasterEndpoint: Registering block manager 172.16.137.155:50556 with 434.4 MiB RAM, BlockManagerId(driver, 172.16.137.155, 50556, None)
+25/11/20 10:54:51 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 172.16.137.155, 50556, None)
+25/11/20 10:54:51 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 172.16.137.155, 50556, None)
+25/11/20 10:54:53 WARN KafkaSourceProvider: Kafka option 'kafka.group.id' has been set on this query, it is
+ not recommended to set this option. This option is unsafe to use since multiple concurrent
+ queries or sources using the same group id will interfere with each other as they are part
+ of the same consumer group. Restarted queries may also suffer interference from the
+ previous run having the same group id. The user should have only one query per group id,
+ and/or set the option 'kafka.session.timeout.ms' to be very small so that the Kafka
+ consumers from the previous query are marked dead by the Kafka group coordinator before the
+ restarted query starts running.
+    
+25/11/20 10:54:53 WARN KafkaSourceProvider: Kafka option 'kafka.group.id' has been set on this query, it is
+ not recommended to set this option. This option is unsafe to use since multiple concurrent
+ queries or sources using the same group id will interfere with each other as they are part
+ of the same consumer group. Restarted queries may also suffer interference from the
+ previous run having the same group id. The user should have only one query per group id,
+ and/or set the option 'kafka.session.timeout.ms' to be very small so that the Kafka
+ consumers from the previous query are marked dead by the Kafka group coordinator before the
+ restarted query starts running.
+    
+25/11/20 10:54:54 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+25/11/20 10:54:54 WARN KafkaSourceProvider: Kafka option 'kafka.group.id' has been set on this query, it is
+ not recommended to set this option. This option is unsafe to use since multiple concurrent
+ queries or sources using the same group id will interfere with each other as they are part
+ of the same consumer group. Restarted queries may also suffer interference from the
+ previous run having the same group id. The user should have only one query per group id,
+ and/or set the option 'kafka.session.timeout.ms' to be very small so that the Kafka
+ consumers from the previous query are marked dead by the Kafka group coordinator before the
+ restarted query starts running.
+    
+25/11/20 10:54:54 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, group.id, session.timeout.ms, auto.offset.reset]' were supplied but are not used yet.
+[WM-KAFKA] batch=0 watermark=1970-01-01T00:00:00.000Z processing_time=2025-11-20T10:55:01.427450 input_rows=0
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=1 watermark=1970-01-01T00:00:00.000Z processing_time=2025-11-20T10:55:03.612532 input_rows=108527
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=2 watermark=1970-01-01T00:00:00.000Z processing_time=2025-11-20T10:55:04.499646 input_rows=35349
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=3 watermark=1970-01-01T00:00:00.000Z processing_time=2025-11-20T10:55:05.097264 input_rows=34926
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=4 watermark=1970-01-01T00:00:00.000Z processing_time=2025-11-20T10:55:05.567236 input_rows=6578
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=5 watermark=1970-01-01T00:00:00.128Z processing_time=2025-11-20T10:55:06.032608 input_rows=4214
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=6 watermark=1970-01-01T00:00:00.203Z processing_time=2025-11-20T10:55:06.469706 input_rows=4312
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=7 watermark=1970-01-01T00:00:00.288Z processing_time=2025-11-20T10:55:06.937564 input_rows=22932
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=8 watermark=1970-01-01T00:00:00.967Z processing_time=2025-11-20T10:55:07.451958 input_rows=23554
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=9 watermark=1970-01-01T00:00:01.013Z processing_time=2025-11-20T10:55:07.895069 input_rows=4704
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=10 watermark=1970-01-01T00:00:01.133Z processing_time=2025-11-20T10:55:08.306424 input_rows=5390
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=11 watermark=1970-01-01T00:00:01.211Z processing_time=2025-11-20T10:55:08.724881 input_rows=5292
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=12 watermark=1970-01-01T00:00:01.292Z processing_time=2025-11-20T10:55:09.126598 input_rows=15190
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=13 watermark=1970-01-01T00:00:01.695Z processing_time=2025-11-20T10:55:09.527111 input_rows=23826
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=14 watermark=1970-01-01T00:00:02.000Z processing_time=2025-11-20T10:55:09.936509 input_rows=7460
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=15 watermark=1970-01-01T00:00:02.076Z processing_time=2025-11-20T10:55:10.323547 input_rows=4979
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=16 watermark=1970-01-01T00:00:02.161Z processing_time=2025-11-20T10:55:10.681886 input_rows=4998
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=17 watermark=1970-01-01T00:00:02.253Z processing_time=2025-11-20T10:55:11.032204 input_rows=4312
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=18 watermark=1970-01-01T00:00:02.334Z processing_time=2025-11-20T10:55:11.481970 input_rows=22846
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=19 watermark=1970-01-01T00:00:03.000Z processing_time=2025-11-20T10:55:12.057451 input_rows=22449
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=20 watermark=1970-01-01T00:00:03.062Z processing_time=2025-11-20T10:55:12.490641 input_rows=4394
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=21 watermark=1970-01-01T00:00:03.167Z processing_time=2025-11-20T10:55:12.874083 input_rows=5684
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=22 watermark=1970-01-01T00:00:03.274Z processing_time=2025-11-20T10:55:13.259862 input_rows=4704
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=23 watermark=1970-01-01T00:00:03.362Z processing_time=2025-11-20T10:55:13.684197 input_rows=14896
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=24 watermark=1970-01-01T00:00:03.775Z processing_time=2025-11-20T10:55:14.191071 input_rows=21694
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=25 watermark=1970-01-01T00:00:04.000Z processing_time=2025-11-20T10:55:14.590959 input_rows=10710
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=26 watermark=1970-01-01T00:00:04.130Z processing_time=2025-11-20T10:55:14.950780 input_rows=6044
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=27 watermark=1970-01-01T00:00:04.243Z processing_time=2025-11-20T10:55:15.324355 input_rows=6370
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=28 watermark=1970-01-01T00:00:04.335Z processing_time=2025-11-20T10:55:15.682284 input_rows=5880
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=29 watermark=1970-01-01T00:00:04.431Z processing_time=2025-11-20T10:55:16.078042 input_rows=20396
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=30 watermark=1970-01-01T00:00:05.000Z processing_time=2025-11-20T10:55:16.506122 input_rows=19056
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=31 watermark=1970-01-01T00:00:05.055Z processing_time=2025-11-20T10:55:16.914005 input_rows=4410
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=32 watermark=1970-01-01T00:00:05.165Z processing_time=2025-11-20T10:55:17.334611 input_rows=5194
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=33 watermark=1970-01-01T00:00:05.243Z processing_time=2025-11-20T10:55:17.756736 input_rows=5096
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=34 watermark=1970-01-01T00:00:05.337Z processing_time=2025-11-20T10:55:18.197629 input_rows=12054
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=35 watermark=1970-01-01T00:00:05.638Z processing_time=2025-11-20T10:55:18.630561 input_rows=16672
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=36 watermark=1970-01-01T00:00:06.000Z processing_time=2025-11-20T10:55:19.112428 input_rows=16868
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=37 watermark=1970-01-01T00:00:06.066Z processing_time=2025-11-20T10:55:19.461015 input_rows=3624
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=38 watermark=1970-01-01T00:00:06.146Z processing_time=2025-11-20T10:55:19.893918 input_rows=4998
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=39 watermark=1970-01-01T00:00:06.232Z processing_time=2025-11-20T10:55:20.299246 input_rows=5390
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=40 watermark=1970-01-01T00:00:06.320Z processing_time=2025-11-20T10:55:20.746730 input_rows=16660
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=41 watermark=1970-01-01T00:00:06.773Z processing_time=2025-11-20T10:55:21.206365 input_rows=15300
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=42 watermark=1970-01-01T00:00:07.000Z processing_time=2025-11-20T10:55:21.678936 input_rows=14508
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=43 watermark=1970-01-01T00:00:07.084Z processing_time=2025-11-20T10:55:22.093945 input_rows=4606
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=44 watermark=1970-01-01T00:00:07.177Z processing_time=2025-11-20T10:55:22.453885 input_rows=4704
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=45 watermark=1970-01-01T00:00:07.255Z processing_time=2025-11-20T10:55:22.937522 input_rows=4998
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=46 watermark=1970-01-01T00:00:07.341Z processing_time=2025-11-20T10:55:23.425319 input_rows=18326
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=47 watermark=1970-01-01T00:00:07.858Z processing_time=2025-11-20T10:55:23.784646 input_rows=17368
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=48 watermark=1970-01-01T00:00:08.000Z processing_time=2025-11-20T10:55:24.239419 input_rows=11000
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=49 watermark=1970-01-01T00:00:08.117Z processing_time=2025-11-20T10:55:24.634261 input_rows=4802
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=50 watermark=1970-01-01T00:00:08.186Z processing_time=2025-11-20T10:55:24.994562 input_rows=5488
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=51 watermark=1970-01-01T00:00:08.276Z processing_time=2025-11-20T10:55:25.406445 input_rows=6664
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=52 watermark=1970-01-01T00:00:08.391Z processing_time=2025-11-20T10:55:25.882470 input_rows=20286
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=53 watermark=1970-01-01T00:00:09.000Z processing_time=2025-11-20T10:55:26.304911 input_rows=16751
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=54 watermark=1970-01-01T00:00:09.014Z processing_time=2025-11-20T10:55:26.616809 input_rows=5794
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=55 watermark=1970-01-01T00:00:09.111Z processing_time=2025-11-20T10:55:26.934936 input_rows=6167
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=56 watermark=1970-01-01T00:00:09.202Z processing_time=2025-11-20T10:55:27.328070 input_rows=4704
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=57 watermark=1970-01-01T00:00:09.287Z processing_time=2025-11-20T10:55:27.662822 input_rows=9310
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=58 watermark=1970-01-01T00:00:09.502Z processing_time=2025-11-20T10:55:28.054966 input_rows=17463
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+25/11/20 10:55:28 WARN NetworkClient: [Producer clientId=producer-1] Error while fetching metadata with correlation id 1 : {results=UNKNOWN_TOPIC_OR_PARTITION}
+[WM-KAFKA] batch=59 watermark=1970-01-01T00:00:10.000Z processing_time=2025-11-20T10:55:28.688299 input_rows=20851
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 10
+}
+[WM-KAFKA] batch=60 watermark=1970-01-01T00:00:10.057Z processing_time=2025-11-20T10:55:29.032102 input_rows=8653
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=61 watermark=1970-01-01T00:00:10.209Z processing_time=2025-11-20T10:55:29.460703 input_rows=6370
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=62 watermark=1970-01-01T00:00:10.319Z processing_time=2025-11-20T10:55:29.860291 input_rows=9310
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=63 watermark=1970-01-01T00:00:10.545Z processing_time=2025-11-20T10:55:30.315626 input_rows=17008
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=64 watermark=1970-01-01T00:00:11.000Z processing_time=2025-11-20T10:55:30.780341 input_rows=18781
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=65 watermark=1970-01-01T00:00:11.063Z processing_time=2025-11-20T10:55:31.186366 input_rows=3626
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=66 watermark=1970-01-01T00:00:11.159Z processing_time=2025-11-20T10:55:31.572471 input_rows=4312
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=67 watermark=1970-01-01T00:00:11.231Z processing_time=2025-11-20T10:55:31.904828 input_rows=5292
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=68 watermark=1970-01-01T00:00:11.329Z processing_time=2025-11-20T10:55:32.293636 input_rows=13426
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=69 watermark=1970-01-01T00:00:11.701Z processing_time=2025-11-20T10:55:32.763430 input_rows=15759
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=70 watermark=1970-01-01T00:00:12.000Z processing_time=2025-11-20T10:55:33.184963 input_rows=18583
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=71 watermark=1970-01-01T00:00:12.093Z processing_time=2025-11-20T10:55:33.578571 input_rows=5585
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=72 watermark=1970-01-01T00:00:12.219Z processing_time=2025-11-20T10:55:33.885565 input_rows=5488
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=73 watermark=1970-01-01T00:00:12.303Z processing_time=2025-11-20T10:55:34.250105 input_rows=7252
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=74 watermark=1970-01-01T00:00:12.478Z processing_time=2025-11-20T10:55:34.652702 input_rows=18142
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=75 watermark=1970-01-01T00:00:13.000Z processing_time=2025-11-20T10:55:35.092114 input_rows=19460
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=76 watermark=1970-01-01T00:00:13.041Z processing_time=2025-11-20T10:55:35.462987 input_rows=5305
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=77 watermark=1970-01-01T00:00:13.137Z processing_time=2025-11-20T10:55:35.808475 input_rows=5096
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=78 watermark=1970-01-01T00:00:13.218Z processing_time=2025-11-20T10:55:36.178012 input_rows=5978
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=79 watermark=1970-01-01T00:00:13.319Z processing_time=2025-11-20T10:55:36.552478 input_rows=11270
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=80 watermark=1970-01-01T00:00:13.637Z processing_time=2025-11-20T10:55:36.959917 input_rows=14852
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=81 watermark=1970-01-01T00:00:14.000Z processing_time=2025-11-20T10:55:37.380620 input_rows=19061
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=82 watermark=1970-01-01T00:00:14.040Z processing_time=2025-11-20T10:55:37.686387 input_rows=5353
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=83 watermark=1970-01-01T00:00:14.163Z processing_time=2025-11-20T10:55:38.023676 input_rows=5292
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=84 watermark=1970-01-01T00:00:14.275Z processing_time=2025-11-20T10:55:38.347640 input_rows=5880
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=85 watermark=1970-01-01T00:00:14.379Z processing_time=2025-11-20T10:55:38.775262 input_rows=17052
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=86 watermark=1970-01-01T00:00:14.867Z processing_time=2025-11-20T10:55:39.130811 input_rows=10988
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=87 watermark=1970-01-01T00:00:15.000Z processing_time=2025-11-20T10:55:39.533119 input_rows=17946
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=88 watermark=1970-01-01T00:00:15.095Z processing_time=2025-11-20T10:55:39.844682 input_rows=4508
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=89 watermark=1970-01-01T00:00:15.219Z processing_time=2025-11-20T10:55:40.207580 input_rows=5586
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=90 watermark=1970-01-01T00:00:15.329Z processing_time=2025-11-20T10:55:40.525155 input_rows=6174
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=91 watermark=1970-01-01T00:00:15.436Z processing_time=2025-11-20T10:55:40.921917 input_rows=19514
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=92 watermark=1970-01-01T00:00:16.000Z processing_time=2025-11-20T10:55:41.288305 input_rows=9996
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=93 watermark=1970-01-01T00:00:16.003Z processing_time=2025-11-20T10:55:41.653910 input_rows=14124
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=94 watermark=1970-01-01T00:00:16.093Z processing_time=2025-11-20T10:55:41.949895 input_rows=4116
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=95 watermark=1970-01-01T00:00:16.182Z processing_time=2025-11-20T10:55:42.282025 input_rows=4802
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=96 watermark=1970-01-01T00:00:16.264Z processing_time=2025-11-20T10:55:42.613075 input_rows=7154
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=97 watermark=1970-01-01T00:00:16.408Z processing_time=2025-11-20T10:55:43.035229 input_rows=20004
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=98 watermark=1970-01-01T00:00:17.000Z processing_time=2025-11-20T10:55:43.382485 input_rows=9106
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=99 watermark=1970-01-01T00:00:17.006Z processing_time=2025-11-20T10:55:43.796262 input_rows=15006
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=100 watermark=1970-01-01T00:00:17.099Z processing_time=2025-11-20T10:55:44.141268 input_rows=4371
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=101 watermark=1970-01-01T00:00:17.196Z processing_time=2025-11-20T10:55:44.484029 input_rows=5684
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=102 watermark=1970-01-01T00:00:17.288Z processing_time=2025-11-20T10:55:44.901611 input_rows=10094
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=103 watermark=1970-01-01T00:00:17.548Z processing_time=2025-11-20T10:55:45.336507 input_rows=15798
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=104 watermark=1970-01-01T00:00:18.000Z processing_time=2025-11-20T10:55:45.738966 input_rows=11662
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=105 watermark=1970-01-01T00:00:18.029Z processing_time=2025-11-20T10:55:46.147015 input_rows=13967
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=106 watermark=1970-01-01T00:00:18.152Z processing_time=2025-11-20T10:55:46.517386 input_rows=4042
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=107 watermark=1970-01-01T00:00:18.237Z processing_time=2025-11-20T10:55:46.860560 input_rows=5390
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=108 watermark=1970-01-01T00:00:18.327Z processing_time=2025-11-20T10:55:47.234053 input_rows=12152
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=109 watermark=1970-01-01T00:00:18.665Z processing_time=2025-11-20T10:55:47.692879 input_rows=12948
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=110 watermark=1970-01-01T00:00:19.000Z processing_time=2025-11-20T10:55:48.108906 input_rows=14406
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=111 watermark=1970-01-01T00:00:19.039Z processing_time=2025-11-20T10:55:48.507536 input_rows=11258
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=112 watermark=1970-01-01T00:00:19.164Z processing_time=2025-11-20T10:55:48.877413 input_rows=4410
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=113 watermark=1970-01-01T00:00:19.244Z processing_time=2025-11-20T10:55:49.325964 input_rows=5390
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=114 watermark=1970-01-01T00:00:19.330Z processing_time=2025-11-20T10:55:49.688956 input_rows=9800
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=115 watermark=1970-01-01T00:00:19.562Z processing_time=2025-11-20T10:55:50.153498 input_rows=16672
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=116 watermark=1970-01-01T00:00:20.000Z processing_time=2025-11-20T10:55:50.538698 input_rows=9795
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 10
+}
+[WM-KAFKA] batch=117 watermark=1970-01-01T00:00:20.053Z processing_time=2025-11-20T10:55:50.954797 input_rows=14222
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=118 watermark=1970-01-01T00:00:20.166Z processing_time=2025-11-20T10:55:51.295189 input_rows=4033
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=119 watermark=1970-01-01T00:00:20.238Z processing_time=2025-11-20T10:55:51.776105 input_rows=5880
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=120 watermark=1970-01-01T00:00:20.335Z processing_time=2025-11-20T10:55:52.225695 input_rows=9310
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=121 watermark=1970-01-01T00:00:20.552Z processing_time=2025-11-20T10:55:52.682925 input_rows=16579
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=122 watermark=1970-01-01T00:00:21.000Z processing_time=2025-11-20T10:55:53.061147 input_rows=4529
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=123 watermark=1970-01-01T00:00:21.040Z processing_time=2025-11-20T10:55:53.495551 input_rows=19009
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=124 watermark=1970-01-01T00:00:21.144Z processing_time=2025-11-20T10:55:53.884423 input_rows=3922
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=125 watermark=1970-01-01T00:00:21.253Z processing_time=2025-11-20T10:55:54.288371 input_rows=6664
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=126 watermark=1970-01-01T00:00:21.335Z processing_time=2025-11-20T10:55:54.653519 input_rows=5782
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=127 watermark=1970-01-01T00:00:21.422Z processing_time=2025-11-20T10:55:55.107392 input_rows=20669
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=128 watermark=1970-01-01T00:00:22.000Z processing_time=2025-11-20T10:55:55.428181 input_rows=3430
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=129 watermark=1970-01-01T00:00:22.034Z processing_time=2025-11-20T10:55:55.823773 input_rows=18326
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=130 watermark=1970-01-01T00:00:22.125Z processing_time=2025-11-20T10:55:56.157931 input_rows=3433
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=131 watermark=1970-01-01T00:00:22.214Z processing_time=2025-11-20T10:55:56.609994 input_rows=4998
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=132 watermark=1970-01-01T00:00:22.292Z processing_time=2025-11-20T10:55:56.998802 input_rows=6762
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=133 watermark=1970-01-01T00:00:22.440Z processing_time=2025-11-20T10:55:57.438331 input_rows=19808
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=134 watermark=1970-01-01T00:00:23.000Z processing_time=2025-11-20T10:55:57.928827 input_rows=3910
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=135 watermark=1970-01-01T00:00:23.045Z processing_time=2025-11-20T10:55:58.315772 input_rows=19796
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=136 watermark=1970-01-01T00:00:23.121Z processing_time=2025-11-20T10:55:58.744277 input_rows=4919
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=137 watermark=1970-01-01T00:00:23.227Z processing_time=2025-11-20T10:55:59.226895 input_rows=5488
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=138 watermark=1970-01-01T00:00:23.298Z processing_time=2025-11-20T10:55:59.685963 input_rows=5978
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=139 watermark=1970-01-01T00:00:23.389Z processing_time=2025-11-20T10:56:00.097965 input_rows=20874
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=140 watermark=1970-01-01T00:00:23.981Z processing_time=2025-11-20T10:56:00.417868 input_rows=4138
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=141 watermark=1970-01-01T00:00:24.010Z processing_time=2025-11-20T10:56:00.795090 input_rows=13328
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=142 watermark=1970-01-01T00:00:24.110Z processing_time=2025-11-20T10:56:01.308453 input_rows=9224
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=143 watermark=1970-01-01T00:00:24.197Z processing_time=2025-11-20T10:56:01.734982 input_rows=6236
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=144 watermark=1970-01-01T00:00:24.311Z processing_time=2025-11-20T10:56:02.200026 input_rows=6174
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=145 watermark=1970-01-01T00:00:24.417Z processing_time=2025-11-20T10:56:02.669824 input_rows=18228
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=146 watermark=1970-01-01T00:00:24.926Z processing_time=2025-11-20T10:56:02.997145 input_rows=5206
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=147 watermark=1970-01-01T00:00:25.000Z processing_time=2025-11-20T10:56:03.322542 input_rows=6290
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=148 watermark=1970-01-01T00:00:25.069Z processing_time=2025-11-20T10:56:03.695236 input_rows=16218
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=149 watermark=1970-01-01T00:00:25.140Z processing_time=2025-11-20T10:56:04.119210 input_rows=3332
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=150 watermark=1970-01-01T00:00:25.236Z processing_time=2025-11-20T10:56:04.508815 input_rows=5194
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=151 watermark=1970-01-01T00:00:25.317Z processing_time=2025-11-20T10:56:04.891744 input_rows=10976
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=152 watermark=1970-01-01T00:00:25.589Z processing_time=2025-11-20T10:56:05.346043 input_rows=15870
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=153 watermark=1970-01-01T00:00:26.000Z processing_time=2025-11-20T10:56:05.796017 input_rows=4791
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=154 watermark=1970-01-01T00:00:26.071Z processing_time=2025-11-20T10:56:06.217700 input_rows=18718
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=155 watermark=1970-01-01T00:00:26.174Z processing_time=2025-11-20T10:56:06.562998 input_rows=5500
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=156 watermark=1970-01-01T00:00:26.288Z processing_time=2025-11-20T10:56:06.964773 input_rows=4802
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=157 watermark=1970-01-01T00:00:26.343Z processing_time=2025-11-20T10:56:07.402875 input_rows=5684
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=158 watermark=1970-01-01T00:00:26.451Z processing_time=2025-11-20T10:56:07.921341 input_rows=19525
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=159 watermark=1970-01-01T00:00:27.000Z processing_time=2025-11-20T10:56:08.248166 input_rows=2940
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=160 watermark=1970-01-01T00:00:27.011Z processing_time=2025-11-20T10:56:08.685701 input_rows=12005
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=161 watermark=1970-01-01T00:00:27.101Z processing_time=2025-11-20T10:56:09.105987 input_rows=12311
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=162 watermark=1970-01-01T00:00:27.194Z processing_time=2025-11-20T10:56:09.485955 input_rows=5002
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=163 watermark=1970-01-01T00:00:27.295Z processing_time=2025-11-20T10:56:09.905260 input_rows=5929
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=164 watermark=1970-01-01T00:00:27.399Z processing_time=2025-11-20T10:56:10.272816 input_rows=15876
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=165 watermark=1970-01-01T00:00:27.838Z processing_time=2025-11-20T10:56:10.607410 input_rows=8195
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=166 watermark=1970-01-01T00:00:28.000Z processing_time=2025-11-20T10:56:10.928877 input_rows=5488
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=167 watermark=1970-01-01T00:00:28.086Z processing_time=2025-11-20T10:56:11.383063 input_rows=18432
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=168 watermark=1970-01-01T00:00:28.157Z processing_time=2025-11-20T10:56:11.784765 input_rows=2859
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=169 watermark=1970-01-01T00:00:28.232Z processing_time=2025-11-20T10:56:12.192955 input_rows=5292
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=170 watermark=1970-01-01T00:00:28.319Z processing_time=2025-11-20T10:56:12.619950 input_rows=14700
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=171 watermark=1970-01-01T00:00:28.718Z processing_time=2025-11-20T10:56:12.981804 input_rows=10988
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=172 watermark=1970-01-01T00:00:29.000Z processing_time=2025-11-20T10:56:13.354998 input_rows=4801
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=173 watermark=1970-01-01T00:00:29.074Z processing_time=2025-11-20T10:56:13.803645 input_rows=21359
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=174 watermark=1970-01-01T00:00:29.158Z processing_time=2025-11-20T10:56:14.150739 input_rows=1862
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=175 watermark=1970-01-01T00:00:29.218Z processing_time=2025-11-20T10:56:14.516200 input_rows=5084
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=176 watermark=1970-01-01T00:00:29.294Z processing_time=2025-11-20T10:56:14.903271 input_rows=12838
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=177 watermark=1970-01-01T00:00:29.657Z processing_time=2025-11-20T10:56:15.350179 input_rows=12753
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=178 watermark=1970-01-01T00:00:30.000Z processing_time=2025-11-20T10:56:15.687393 input_rows=4997
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 10
+}
+[WM-KAFKA] batch=179 watermark=1970-01-01T00:00:30.069Z processing_time=2025-11-20T10:56:16.041098 input_rows=13622
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=180 watermark=1970-01-01T00:00:30.154Z processing_time=2025-11-20T10:56:16.378915 input_rows=11392
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=181 watermark=1970-01-01T00:00:30.243Z processing_time=2025-11-20T10:56:16.721182 input_rows=5096
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=182 watermark=1970-01-01T00:00:30.340Z processing_time=2025-11-20T10:56:17.077482 input_rows=7938
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=183 watermark=1970-01-01T00:00:30.531Z processing_time=2025-11-20T10:56:17.424949 input_rows=16379
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=184 watermark=1970-01-01T00:00:31.000Z processing_time=2025-11-20T10:56:17.761338 input_rows=5292
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=185 watermark=1970-01-01T00:00:31.042Z processing_time=2025-11-20T10:56:18.090109 input_rows=11074
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=186 watermark=1970-01-01T00:00:31.138Z processing_time=2025-11-20T10:56:18.455364 input_rows=13340
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=187 watermark=1970-01-01T00:00:31.218Z processing_time=2025-11-20T10:56:18.756766 input_rows=4704
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=188 watermark=1970-01-01T00:00:31.309Z processing_time=2025-11-20T10:56:19.090184 input_rows=5488
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=189 watermark=1970-01-01T00:00:31.430Z processing_time=2025-11-20T10:56:19.452762 input_rows=18792
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=190 watermark=1970-01-01T00:00:31.999Z processing_time=2025-11-20T10:56:19.786437 input_rows=4623
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=191 watermark=1970-01-01T00:00:32.020Z processing_time=2025-11-20T10:56:20.145415 input_rows=8428
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=192 watermark=1970-01-01T00:00:32.124Z processing_time=2025-11-20T10:56:20.522886 input_rows=17162
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=193 watermark=1970-01-01T00:00:32.186Z processing_time=2025-11-20T10:56:20.828186 input_rows=3458
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=194 watermark=1970-01-01T00:00:32.271Z processing_time=2025-11-20T10:56:21.152653 input_rows=4312
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=195 watermark=1970-01-01T00:00:32.334Z processing_time=2025-11-20T10:56:21.519466 input_rows=19110
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=196 watermark=1970-01-01T00:00:32.908Z processing_time=2025-11-20T10:56:21.834951 input_rows=6597
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=197 watermark=1970-01-01T00:00:33.000Z processing_time=2025-11-20T10:56:22.178754 input_rows=5880
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=198 watermark=1970-01-01T00:00:33.129Z processing_time=2025-11-20T10:56:22.568017 input_rows=18620
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=199 watermark=1970-01-01T00:00:33.191Z processing_time=2025-11-20T10:56:22.848836 input_rows=5962
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=200 watermark=1970-01-01T00:00:33.319Z processing_time=2025-11-20T10:56:23.213136 input_rows=6174
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=201 watermark=1970-01-01T00:00:33.417Z processing_time=2025-11-20T10:56:23.609872 input_rows=16660
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=202 watermark=1970-01-01T00:00:33.882Z processing_time=2025-11-20T10:56:24.027342 input_rows=6088
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=203 watermark=1970-01-01T00:00:34.000Z processing_time=2025-11-20T10:56:24.377720 input_rows=5978
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=204 watermark=1970-01-01T00:00:34.107Z processing_time=2025-11-20T10:56:24.708787 input_rows=15974
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=205 watermark=1970-01-01T00:00:34.182Z processing_time=2025-11-20T10:56:25.010246 input_rows=7852
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=206 watermark=1970-01-01T00:00:34.279Z processing_time=2025-11-20T10:56:25.337353 input_rows=4704
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=207 watermark=1970-01-01T00:00:34.367Z processing_time=2025-11-20T10:56:25.708503 input_rows=13377
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=208 watermark=1970-01-01T00:00:34.717Z processing_time=2025-11-20T10:56:26.037389 input_rows=11429
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=209 watermark=1970-01-01T00:00:35.000Z processing_time=2025-11-20T10:56:26.408428 input_rows=5096
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=210 watermark=1970-01-01T00:00:35.063Z processing_time=2025-11-20T10:56:26.706426 input_rows=8526
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=211 watermark=1970-01-01T00:00:35.129Z processing_time=2025-11-20T10:56:27.065672 input_rows=15300
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=212 watermark=1970-01-01T00:00:35.225Z processing_time=2025-11-20T10:56:27.360692 input_rows=4312
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=213 watermark=1970-01-01T00:00:35.326Z processing_time=2025-11-20T10:56:27.694517 input_rows=7840
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=214 watermark=1970-01-01T00:00:35.504Z processing_time=2025-11-20T10:56:28.060484 input_rows=17162
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=215 watermark=1970-01-01T00:00:36.000Z processing_time=2025-11-20T10:56:28.388004 input_rows=4998
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=216 watermark=1970-01-01T00:00:36.049Z processing_time=2025-11-20T10:56:28.694883 input_rows=5684
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=217 watermark=1970-01-01T00:00:36.139Z processing_time=2025-11-20T10:56:29.075825 input_rows=17640
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=218 watermark=1970-01-01T00:00:36.210Z processing_time=2025-11-20T10:56:29.365428 input_rows=5206
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=219 watermark=1970-01-01T00:00:36.317Z processing_time=2025-11-20T10:56:29.687579 input_rows=5782
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=220 watermark=1970-01-01T00:00:36.419Z processing_time=2025-11-20T10:56:30.058688 input_rows=18424
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=221 watermark=1970-01-01T00:00:36.984Z processing_time=2025-11-20T10:56:30.365584 input_rows=3432
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=222 watermark=1970-01-01T00:00:37.006Z processing_time=2025-11-20T10:56:30.679436 input_rows=5096
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=223 watermark=1970-01-01T00:00:37.106Z processing_time=2025-11-20T10:56:31.021033 input_rows=11858
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=224 watermark=1970-01-01T00:00:37.169Z processing_time=2025-11-20T10:56:31.417195 input_rows=14026
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=225 watermark=1970-01-01T00:00:37.274Z processing_time=2025-11-20T10:56:31.724411 input_rows=5292
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=226 watermark=1970-01-01T00:00:37.393Z processing_time=2025-11-20T10:56:32.142341 input_rows=16072
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=227 watermark=1970-01-01T00:00:37.874Z processing_time=2025-11-20T10:56:32.462912 input_rows=8352
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=228 watermark=1970-01-01T00:00:38.000Z processing_time=2025-11-20T10:56:32.757616 input_rows=7642
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=229 watermark=1970-01-01T00:00:38.130Z processing_time=2025-11-20T10:56:33.140466 input_rows=7056
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=230 watermark=1970-01-01T00:00:38.211Z processing_time=2025-11-20T10:56:33.489806 input_rows=15645
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=231 watermark=1970-01-01T00:00:38.284Z processing_time=2025-11-20T10:56:33.842620 input_rows=5012
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=232 watermark=1970-01-01T00:00:38.381Z processing_time=2025-11-20T10:56:34.226055 input_rows=18130
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=233 watermark=1970-01-01T00:00:38.917Z processing_time=2025-11-20T10:56:34.589116 input_rows=5307
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=234 watermark=1970-01-01T00:00:39.000Z processing_time=2025-11-20T10:56:34.890165 input_rows=4802
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=235 watermark=1970-01-01T00:00:39.086Z processing_time=2025-11-20T10:56:35.206611 input_rows=8722
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=236 watermark=1970-01-01T00:00:39.180Z processing_time=2025-11-20T10:56:35.593659 input_rows=18076
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=237 watermark=1970-01-01T00:00:39.269Z processing_time=2025-11-20T10:56:35.923744 input_rows=5782
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=238 watermark=1970-01-01T00:00:39.429Z processing_time=2025-11-20T10:56:36.281167 input_rows=15092
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=239 watermark=1970-01-01T00:00:39.874Z processing_time=2025-11-20T10:56:36.604254 input_rows=7264
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=240 watermark=1970-01-01T00:00:40.000Z processing_time=2025-11-20T10:56:36.902242 input_rows=4998
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 10
+}
+[WM-KAFKA] batch=241 watermark=1970-01-01T00:00:40.065Z processing_time=2025-11-20T10:56:37.201717 input_rows=5292
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=242 watermark=1970-01-01T00:00:40.147Z processing_time=2025-11-20T10:56:37.564342 input_rows=17052
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=243 watermark=1970-01-01T00:00:40.213Z processing_time=2025-11-20T10:56:37.883225 input_rows=5696
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=244 watermark=1970-01-01T00:00:40.314Z processing_time=2025-11-20T10:56:38.214894 input_rows=11809
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=245 watermark=1970-01-01T00:00:40.640Z processing_time=2025-11-20T10:56:38.572183 input_rows=13585
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=246 watermark=1970-01-01T00:00:41.000Z processing_time=2025-11-20T10:56:38.851747 input_rows=4018
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=247 watermark=1970-01-01T00:00:41.044Z processing_time=2025-11-20T10:56:39.153241 input_rows=5390
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=248 watermark=1970-01-01T00:00:41.135Z processing_time=2025-11-20T10:56:39.484090 input_rows=11858
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=249 watermark=1970-01-01T00:00:41.188Z processing_time=2025-11-20T10:56:39.850120 input_rows=11870
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=250 watermark=1970-01-01T00:00:41.267Z processing_time=2025-11-20T10:56:40.154851 input_rows=6791
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=251 watermark=1970-01-01T00:00:41.448Z processing_time=2025-11-20T10:56:40.546351 input_rows=18779
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=252 watermark=1970-01-01T00:00:42.000Z processing_time=2025-11-20T10:56:40.829175 input_rows=3234
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=253 watermark=1970-01-01T00:00:42.019Z processing_time=2025-11-20T10:56:41.168118 input_rows=4508
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=254 watermark=1970-01-01T00:00:42.080Z processing_time=2025-11-20T10:56:41.468612 input_rows=10094
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=255 watermark=1970-01-01T00:00:42.183Z processing_time=2025-11-20T10:56:41.876714 input_rows=16496
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=256 watermark=1970-01-01T00:00:42.265Z processing_time=2025-11-20T10:56:42.161705 input_rows=4967
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=257 watermark=1970-01-01T00:00:42.410Z processing_time=2025-11-20T10:56:42.548454 input_rows=18914
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=258 watermark=1970-01-01T00:00:42.961Z processing_time=2025-11-20T10:56:42.842219 input_rows=4618
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=259 watermark=1970-01-01T00:00:43.000Z processing_time=2025-11-20T10:56:43.138002 input_rows=3875
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=260 watermark=1970-01-01T00:00:43.064Z processing_time=2025-11-20T10:56:43.461398 input_rows=3822
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=261 watermark=1970-01-01T00:00:43.132Z processing_time=2025-11-20T10:56:43.825058 input_rows=18424
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=262 watermark=1970-01-01T00:00:43.195Z processing_time=2025-11-20T10:56:44.185102 input_rows=5923
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=263 watermark=1970-01-01T00:00:43.278Z processing_time=2025-11-20T10:56:44.559202 input_rows=14502
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=264 watermark=1970-01-01T00:00:43.690Z processing_time=2025-11-20T10:56:44.899941 input_rows=12699
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=265 watermark=1970-01-01T00:00:44.000Z processing_time=2025-11-20T10:56:45.203781 input_rows=5272
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=266 watermark=1970-01-01T00:00:44.076Z processing_time=2025-11-20T10:56:45.504465 input_rows=5292
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=267 watermark=1970-01-01T00:00:44.165Z processing_time=2025-11-20T10:56:45.860168 input_rows=14210
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=268 watermark=1970-01-01T00:00:44.228Z processing_time=2025-11-20T10:56:46.176189 input_rows=9128
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=269 watermark=1970-01-01T00:00:44.322Z processing_time=2025-11-20T10:56:46.531819 input_rows=10290
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=270 watermark=1970-01-01T00:00:44.634Z processing_time=2025-11-20T10:56:46.920566 input_rows=13850
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=271 watermark=1970-01-01T00:00:45.000Z processing_time=2025-11-20T10:56:47.205255 input_rows=4496
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=272 watermark=1970-01-01T00:00:45.060Z processing_time=2025-11-20T10:56:47.531212 input_rows=4900
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=273 watermark=1970-01-01T00:00:45.134Z processing_time=2025-11-20T10:56:47.873793 input_rows=12054
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=274 watermark=1970-01-01T00:00:45.224Z processing_time=2025-11-20T10:56:48.253368 input_rows=14418
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=275 watermark=1970-01-01T00:00:45.317Z processing_time=2025-11-20T10:56:48.587596 input_rows=10780
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=276 watermark=1970-01-01T00:00:45.650Z processing_time=2025-11-20T10:56:48.931086 input_rows=13450
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=277 watermark=1970-01-01T00:00:46.000Z processing_time=2025-11-20T10:56:49.258135 input_rows=4916
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=278 watermark=1970-01-01T00:00:46.050Z processing_time=2025-11-20T10:56:49.595473 input_rows=4312
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=279 watermark=1970-01-01T00:00:46.113Z processing_time=2025-11-20T10:56:49.910353 input_rows=10486
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=280 watermark=1970-01-01T00:00:46.200Z processing_time=2025-11-20T10:56:50.279443 input_rows=15006
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=281 watermark=1970-01-01T00:00:46.285Z processing_time=2025-11-20T10:56:50.620972 input_rows=12348
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=282 watermark=1970-01-01T00:00:46.676Z processing_time=2025-11-20T10:56:50.944868 input_rows=12834
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=283 watermark=1970-01-01T00:00:47.000Z processing_time=2025-11-20T10:56:51.241761 input_rows=2548
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=284 watermark=1970-01-01T00:00:47.000Z processing_time=2025-11-20T10:56:51.584580 input_rows=1862
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=285 watermark=1970-01-01T00:00:47.000Z processing_time=2025-11-20T10:56:51.941374 input_rows=1862
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}
+[WM-KAFKA] batch=286 watermark=1970-01-01T00:00:47.000Z processing_time=2025-11-20T10:56:52.895106 input_rows=20102
+[SINK] {
+  "description" : "org.apache.spark.sql.kafka010.KafkaSourceProvider$KafkaTable@6d940e4c",
+  "numOutputRows" : 0
+}

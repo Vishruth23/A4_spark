@@ -1,0 +1,20 @@
+parallelism = 2
+Poisson
+    throughput : 40000 latency : 6111.94 ms
+    throughput : 60000 latency : 8586.42 ms
+    throughput : 80000 latency : 11433.72 ms
+    throughput : 100000 latency : 14036.76 ms
+
+MMPP:
+    throughput : 40000 latency : 5829.80 ms
+    throughput : 60000 latency : 6936.58 ms
+    throughput : 80000 latency : 8693.04 ms
+    throughput : 100000 latency : 10293.12 ms
+
+parallelism = 1
+Poisson 
+    throughput : 60000 latency : 9463.02 ms
+
+parallelism = 4
+Poisson 
+    throughput : 60000 latency : 7909.45 ms
